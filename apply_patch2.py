@@ -10,7 +10,7 @@ old='''function openQuiz(nb) {
   for (const k in keys) keys[k] = false;
 
   const qh2 = document.getElementById('quizTitle');
-  if (qh2) qh2.textContent = 'CUADERNO DE MATEMÁTICAS';
+  if (qh2) qh2.textContent = 'CUADERNO DE MATEMï¿½TICAS';
 
   const q = makeQuestion(player.level);
   currentAnswer = q.answer;
@@ -28,7 +28,7 @@ new='''function openQuiz(nb) {
   for (const k in keys) keys[k] = false;
 
   const qh2 = document.getElementById('quizTitle');
-  if (qh2) qh2.textContent = 'CUADERNO DE MATEMÁTICAS';
+  if (qh2) qh2.textContent = 'CUADERNO DE MATEMï¿½TICAS';
 
   showQuestion(makeQuestion(player.level));
 }'''
@@ -42,7 +42,7 @@ old2='''function openQuizCustom(cb, title = null) {
   quizCallback = cb;
   currentNotebook = null;
   const qh2 = document.getElementById('quizTitle');
-  if (qh2) qh2.textContent = title || 'CUADERNO DE MATEMÁTICAS';
+  if (qh2) qh2.textContent = title || 'CUADERNO DE MATEMï¿½TICAS';
   const q = makeQuestion(player.level);
   currentAnswer = q.answer;
   qText.textContent = q.text + ' = ?';
@@ -55,7 +55,7 @@ new2='''function openQuizCustom(cb, title = null) {
   quizCallback = cb;
   currentNotebook = null;
   const qh2 = document.getElementById('quizTitle');
-  if (qh2) qh2.textContent = title || 'CUADERNO DE MATEMÁTICAS';
+  if (qh2) qh2.textContent = title || 'CUADERNO DE MATEMï¿½TICAS';
   showQuestion(makeQuestion(player.level));
 }'''
 if old2 in s:
