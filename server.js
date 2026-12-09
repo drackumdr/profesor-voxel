@@ -20,9 +20,15 @@ const BLOCKED_PATHS = new Set([
 
 app.use((req, res, next) => {
   const normalized = path.posix.normalize(req.path);
+  const segments = normalized.split('/').filter(Boolean);
+  const hasHiddenSegment = segments.some(seg => seg.startsWith('.'));
   if (
     BLOCKED_PATHS.has(normalized) ||
-    normalized.startsWith('/node_modules') ||
+    hasHiddenSegment ||
+    normalized === '/tests' ||
+    normalized.startsWith('/tests/') ||
+    normalized === '/node_modules' ||
+    normalized.startsWith('/node_modules/') ||
     normalized.endsWith('.bak') ||
     normalized.endsWith('.py')
   ) {

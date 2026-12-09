@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
-    "build": "node --check server.js",
-    "lint": "node --check server.js"
+    "build": "node --check server.js && node --check tutor/skills.js && node --check tutor/engine.js && node --check tutor/phrases.js && node --check tutor/feedback.js && node --check tutor/phase-log.js && node --check tutor/session-timer.js && node --check tutor/cycle.js && node --check tutor/cycle-template.js && node --check tutor/cycle-configs.js && node --check tutor/cycle-add-carry.js && node --check tutor/diagnostic.js && node --check tutor/engines/fusion-engine.js && node --check tutor/minigames.js && node --check tutor/playground.js && node --check tutor/parent-gate.js && node --check tutor/world-quiz.js && node --check tutor/studio-ui.js && node --check tutor/voxel-engine.js",
+    "lint": "node --check server.js && node --check tutor/skills.js && node --check tutor/engine.js && node --check tutor/phrases.js && node --check tutor/feedback.js && node --check tutor/phase-log.js && node --check tutor/session-timer.js && node --check tutor/cycle.js && node --check tutor/cycle-template.js && node --check tutor/cycle-configs.js && node --check tutor/cycle-add-carry.js && node --check tutor/diagnostic.js && node --check tutor/engines/fusion-engine.js && node --check tutor/minigames.js && node --check tutor/playground.js && node --check tutor/parent-gate.js && node --check tutor/world-quiz.js && node --check tutor/studio-ui.js && node --check tutor/voxel-engine.js",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "express": "^4.21.2"

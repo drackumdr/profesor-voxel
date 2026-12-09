@@ -1,5 +1,8 @@
 {
   "name": "MathCraft — El Profesor Voxel",
   "description": "Juego educativo voxel: recoge cuadernos, resuelve operaciones y escapa del Profesor.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
